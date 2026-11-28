@@ -1,6 +1,6 @@
 # ESTADO — migracao-bling- (formato da seção 21.3 do padrão)
 
-- Data da última gravação: 18/11/2026, 20h (fechamento do plantão de quarta, feito pela sessão antiga).
+- Data da última gravação: 28/11/2026, 11h15 (pedido #361: rotinas refeitas).
 - Modelo padrão: Sonnet (atendimento e rotina, seção 8). Opus só para tarefa técnica pesada, com OK do Weslei.
 - Modo padrão: Plano e depois Automático. O plantão roda em Automático com a lista de ações liberadas do
   .claude/settings.json (exceção registrada no brief).
@@ -18,6 +18,12 @@
 - A sessão nova do plantão ainda não avisou que assumiu.
 
 ## Próxima tarefa
+- 28/11 noite: Braço troca fornecedor e marca SILVESTONE em 25 produtos (pedido do Compras de 25/11); resultado
+  ao Compras em 30/11 8h30 (tarefa de conversa nova, trig_012dv7xDP7WmkGxsjoVgGnbF).
+- Rotinas (pedido #361, OK do Weslei 28/11): preparo de segunda 21h07 e registro mensal caem no Braço
+  (trig_01Y6wU4oQ1zqoGCXidx2kQAs, trig_01BGtH4HQve62hLbnwWsE7wy); relatório de terça 9h17 abre conversa nova
+  (trig_014SZtieCcE47najEvfHanUT). As 3 antigas desligadas. Conferir a 1ª rodada em 01/12.
+- Plantão do WhatsApp parado desde 18/11: tarefa presa a esta conversa falha (aparelho confiável).
 - Quinta 19/11, 8h30: mandar ao Compras o resultado do lote (feito pelo Braço às 20h38, sem erros): os 10
   produtos passaram de FORTEMIX para MARLUCE GOMES HOMEM com custo e código mantidos; os 34 produtos desse
   fornecedor (24 antigos + 10 novos) estavam sem marca e agora têm MGH; nenhum tinha outra marca.
